@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+kaggle_raw/
+active_dataset/
+*.pth
